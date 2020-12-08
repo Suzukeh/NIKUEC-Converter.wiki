@@ -53,7 +53,7 @@
 
 ある程度鮮度はあったほうがいいかと思いますが，それはこの際置いときましょう．未だに[5000兆円コンバーター](https://chrome.google.com/webstore/detail/5000%E5%85%86%E5%86%86%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC/mgaphgebhfgmkahikdhdomnnpelbijmo)入れてる私みたいな人間もいますから．とにかくネタを用意してください．
 
-今回私が用意したのはです．[MIKUEC 2020][MIKUEC](ファンメイドミクライブ)においてMCのネタとして登場したパワーワード，それが**NIKUEC**です．
+今回私が用意したのは**NIKUEC**です．[MIKUEC2020][MIKUEC](ファンメイドミクライブ)においてMCのネタとして登場したパワーワード，それが**NIKUEC**です．
 
 みく ≒ にく = 焼き肉　　　**！！！MCで焼き肉やるか！！！**
 
@@ -61,7 +61,7 @@
 
 ### 機能を考える
 
-先述の要素から考えれば，MIKUECを置換してNIKUECにしていくというのが自然でしょう．ここで[MIKUEC][MIKUEC]のページを眺めてみます．
+なにはともあれ，[MIKUEC][MIKUEC]のページを眺めてみましょう．
 
 ![image](https://user-images.githubusercontent.com/49985092/101497693-97466d80-39ae-11eb-9b37-4d252ffecea4.png)
 
@@ -102,7 +102,7 @@
 
 `c.textContent = c.textContent.replace(/です。/g, "でござるよ。");`
 
-がサンプルにおける置換を担う部分であることは容易にわかります．正規表現もコンリテの**Emacs**のあたりでやっているはずです．しかしこのサイトは超親切で，
+がサンプルにおける置換を担う部分であることは容易にわかります．正規表現もコンリテのEmacsのあたりでやっているはずです．しかしこのサイトは超親切で，
 
 > 2種類以上の書き換えを行う場合には `"ビールもワインも大好きです".replace(/ビール|麦酒/, "🍺").replace(/ワイン/, "🍷")` のように数珠つなぎに書くことができます。
 
@@ -136,7 +136,7 @@ JavaScriptで実際に置換する部分はできました．あとはこれをc
 ```json
 {
 	"manifest_version": 2,
-	"description" : "An extension to convert a story from MIKUEC into NIKUEC",
+	"description" : "Converting the story about MIKUEC into about NIKUEC.",
 	"name": "NIKUECコンバーター",
 	"short_name": "NIKUEConv",
 	"version": "0.2.9",
@@ -146,7 +146,7 @@ JavaScriptで実際に置換する部分はできました．あとはこれをc
 	    "128": "icon128.png"
 	},
 	"permissions": [
-	    "activeTab"
+		    "activeTab"
 	],
 	"content_scripts": [
 		{
@@ -154,6 +154,8 @@ JavaScriptで実際に置換する部分はできました．あとはこれをc
 		    "js": ["nikueconverter.js"]
 		}
 	]
+}
+
 ```
 
 ただし，`"manifest_version": 2,`だけは変更しないでください．このファイルの更新とか言う意味ではなく，マニフェストのフォーマット自体のバージョンを示しています．バージョンが2じゃないとインストール時に弾かれます．
@@ -205,7 +207,7 @@ NIKUEConverter
 
 1. Chrome拡張機能のページ(chrome://extensions/)を開く
 
-1. 右上のデベロッパーモードのトグルをオンにする
+2. 右上のデベロッパーモードのトグルをオンにする
 
 ![デベロッパーモード](https://user-images.githubusercontent.com/49985092/99900568-8a115980-2cf3-11eb-8390-b760df9d72e4.png)
 
