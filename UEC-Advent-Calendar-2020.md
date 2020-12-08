@@ -4,9 +4,9 @@
 
 本記事は[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)の9日目の記事です。
 
-前日は[ニー子くん](https://note.com/notkawaii_neet/n/nb4639211dad5)です.
+前日は[ニー子くんのカクテルの記事](https://note.com/notkawaii_neet/n/nb4639211dad5)です．まだ18歳の人もいるんですよ！！！
 
-明日はCra2yPierr0tさんです．
+明日はCra2yPierr0tさんです．予告がすでに強そう．
 
 ### 誰？
 
