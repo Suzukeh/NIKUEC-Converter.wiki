@@ -6,7 +6,7 @@
 
 前日は[ニー子くんのカクテルの記事](https://note.com/notkawaii_neet/n/nb4639211dad5)です．まだ18歳の人もいるんですよ！！！
 
-明日はCra2yPierr0tさんです．予告がすでに強そう．
+明日はCra2yPierr0tさんです．予告がすでに強そう． **追記**：こちらです．[自宅で簡単☆計算加速装置](https://cra2ypierr0t.hatenablog.jp/entry/2020/12/10/023834)
 
 ### 誰？
 
