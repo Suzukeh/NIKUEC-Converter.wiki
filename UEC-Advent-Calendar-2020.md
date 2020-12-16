@@ -1,6 +1,8 @@
-# 誰でもカンタン！ クソコラ拡張機能の作り方
+# 誰でもカンタン！ クソコラ拡張機能の作り方　
+### 【Chromeウェブストアで[公開されました](https://chrome.google.com/webstore/detail/nikuec%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC/gjbgkgkildonmlkggcnenebkeigddkpf)！ 12/17追記】
 
 [MIKUEC]: https://mikuec.com/2020/
+[NIKUECコンバーター]: https://chrome.google.com/webstore/detail/nikuec%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%83%BC/gjbgkgkildonmlkggcnenebkeigddkpf
 
 本記事は[UEC Advent Calendar 2020](https://adventar.org/calendars/5070)の9日目の記事です。
 
@@ -203,6 +205,9 @@ NIKUEConverter
 
 ### インストールする
 
+**12/17追記**　Chromeウェブストアで公開されました．より手軽に試せます．
+[NIKUECコンバーター]
+
 さあようやく念願のインストールです．
 
 1. Chrome拡張機能のページ(chrome://extensions/)を開く
@@ -225,7 +230,7 @@ NIKUEConverter
 
 NIKUECコンバーターの完成品はこちらです．
 
-[NIKUEC-Converter](https://github.com/Suzukeh/NIKUEC-Converter)
+[NIKUEC-Converter](https://github.com/Suzukeh/NIKUEC-Converter) (GitHub)
 
 また，こちらの方々のめっちゃありがたい感想が唐突にシュールになるので，がっかり感を得たい人には特におすすめです．
 
@@ -237,7 +242,14 @@ NIKUECコンバーターの完成品はこちらです．
 
 ## 終わりに
 
-現在Chromeウェブストアの審査待ちです．いずれはストアに並び，もっと手軽に試せるようになると思います．
+~~現在Chromeウェブストアの審査待ちです．いずれはストアに並び，もっと手軽に試せるようになると思います．~~
 
-![image](https://user-images.githubusercontent.com/49985092/101507329-c9a99800-39b9-11eb-9d56-bd5d28abd26d.png)
+審査通って[NIKUECコンバーター]はChromeウェブストアから入れられるようになりました．
+
+![image](https://user-images.githubusercontent.com/49985092/102388962-d52e3c00-4015-11eb-856f-46dcb61e0c81.png)
+
+！！！！！！！！！！！！！うおおおおおお！！！！！！！！！！！！！
+
+![image](https://user-images.githubusercontent.com/49985092/102389568-a06eb480-4016-11eb-8aa4-340e150f8fe5.png)
+
 
